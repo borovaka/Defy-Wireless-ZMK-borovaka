@@ -102,7 +102,7 @@
  *                 62  63  64  65     66  67  68  69
  *
  *      =   1   2   3   4   5  Kp      `   6   7   8   9   0   -
- *    Tab   Q   W   E   R   T   [      ]   Y   U   I   O   P   \
+ *    Tab   Q   W   E   R   T Hyp    Hyp   Y   U   I   O   P   \
  *    Esc   A   S   D   F   G CAG    CAG   H   J   K   L   ;   '
  *    Sft   Z   X   C   V   B              N   M   ,   .   / Sft
  *                Ctl Spc Alt Gui    Gui Alt Spc Ctl
@@ -154,7 +154,7 @@
             display-name = "Base";
             bindings = <
                 &kp EQUAL  &kp N1         &kp N2       &kp N3           &kp N4          &kp N5             &tog 1                    &defy_profile_tap 0 GRAVE  &kp N6         &kp N7          &kp N8        &kp N9                &kp N0            &kp MINUS
-                &kp TAB    &kp Q          &kp W        &kp E            &kp R           &kp T              &kp LBKT                  &kp RBKT          &kp Y          &kp U           &kp I         &kp O                 &kp P             &kp BSLH
+                &kp TAB    &kp Q          &kp W        &kp E            &kp R           &kp T              &kp LA(LC(LS(LGUI)))      &kp LA(LC(RS(RGUI)))  &kp Y          &kp U           &kp I         &kp O                 &kp P             &kp BSLH
                 &kp ESC    &kp A          &kp S        &kp D            &kp F           &kp G              &kp LA(LC(LGUI))          &kp LA(LC(RGUI))  &kp H          &kp J           &kp K         &kp L                 &kp SEMI          &kp SQT
                 &kp LSHFT  &kp Z          &kp X        &kp C            &kp V           &kp B                                                          &kp N          &kp M           &kp COMMA     &kp DOT               &kp FSLH          &kp RSHFT
 
